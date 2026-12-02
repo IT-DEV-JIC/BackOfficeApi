@@ -46,13 +46,13 @@ spring:
 
   ai:
     ollama:
-      base-url: http://10.0.41.180:11434
+      base-url: http://10.0.41.230:11434
       chat:
         model: qwen3:30b-a3b
 
   datasource:
     driver-class-name: oracle.jdbc.OracleDriver
-    url: jdbc:oracle:thin:@//10.0.41.141:1521/ORCL.JIC.LOCAL
+    url: ENC(9pGh/l76rGnJa6uiiokn19A8QvebYg9hNOk3g0VJett/tpDPeYptiuHHvuNS0Gt40yIEhKICIGL8ih++NlTMd7spF62W6wZNHLDnilpIXp4CfApC7pt14dqlx2YPu5F+)
     username: ENC(0SMFLl+A81CLd3GlM+w7ToILCeTBz3y2NnUjdV7zhYPs5mhPpBtSW4FCC+8WcFvd)
     password: ENC(ceFKslXn0nb1j5dSpVKYiA9AP4CoH3+VUZFDJ2uugf/xguk8b9vQQpNnRpZcH39K)
     hikari:
@@ -127,9 +127,11 @@ encryption:
       aes2: ENC(oBTkWJp0/+maUSUNzOCUBzVpnftjO1PXYdEKIPxL0zX1KKL5d42TqK8GMWO/90kjISvi5TZk9sEqQCNiMaH02gE9xKtsot7e/1LIbX/11to=)
       credentialsusername: ENC(+JNGnYIRwQ1JKxMF+zodUgEKSeo0s6hH3+xsjdGTJw5z5xeRFxRehfjD3NpMwZ29)
       credentialspassword: ENC(53Kh8cdhlOEiUo+tDv4oYrhx3pfWPuANisfipCuBtXUscDOYaJfugJtjQNwu+GPv)
-      mailerusername: ENC(niSesMt1A31xz+HLKnO5muRMUMsdibLzC1orUJFS2es6K/w2hAEK57dbnYjVR5MU)
-      mailerpassword: ENC(seYIN25KiNoYPB1cwYPVgWhnOLFI2a1EwRQiQ7vUI/JFF4FuGDejc7yPPFj7HRlETaJK9g6e7q9chEgjH1PU1g==)
+      mailerusername: ENC(1I1T6kUy518BoSvDGUj9kpYdrJFN9nqvCRoKv/MZf8bCWTMTAKLikacdAmafgrT6)
+      mailerpassword: ENC(x9ECNmkkXIQwOjZrgeQh+iB7CFN4oV2TVl/zW0Hab6ac5BtY34iVALeu3MVznYBXtx6WquHNnwbD7Xv2pMQLMg90XAop0BYRK6SNjN9bXM0=)
+      mailerhost: ENC(jE5MLoRkHjGkiYG1Q/OvNOYJgl6vc20YYVRB9omZLmTr3wi3VoXYPhmztacYFKxN)
+      mailerport: ENC(lRLzlhSfaeqGf1Z7giPSCvYh4lrJetd+RAfxaAXubWBUJFscdWWjomS1Jc3wICO1)
+      attachmentsdirectory: ENC(cpSikhlIB0LkrsQCd2gMXVeepE96akTVzd4YekUbI7aerk0hD94iPhaQWVUjiMDT4XwCti/mynxb5qRX1NYqUWXRmeKqFbTSi03xLwNDEs8=)
+      trustStorePath: ENC(KTRRh8J3CYgvkzRFZKCGZ0gNut0pNwhrgi4Hc0k5VxTrYcXTCq9vY7yGr1jiIB6Cx6sYe8b0yoc7aXJMhNGZB9q+yFpR9TmY30RxPcrxqRQ=)
+      trustStorePassword: ENC(6Zsb2GczrnmvWvt5jHFnwhAeD0dk/AuAP8rffDlHSytlYORZfjJ4et0J/W890bDi)
     default: aes2
-
-attachments:
-  directory: D:/TomcatApps/Attachments/Attachment

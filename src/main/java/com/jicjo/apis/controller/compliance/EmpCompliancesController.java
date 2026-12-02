@@ -10,9 +10,13 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
+import java.io.IOException;
 import java.io.Serial;
 import java.io.Serializable;
 import java.net.URISyntaxException;
+import java.security.KeyManagementException;
+import java.security.KeyStoreException;
+import java.security.NoSuchAlgorithmException;
 import java.text.ParseException;
 import java.util.Map;
 
@@ -39,7 +43,7 @@ public class EmpCompliancesController implements Serializable {
     }
 
     @PostMapping("/addEmpCompliances")
-    public ResponseEntity<?> addEmpCompliances(@RequestBody EmpCompliancesDto empCompliances) throws ParseException, URISyntaxException {
+    public ResponseEntity<?> addEmpCompliances(@RequestBody EmpCompliancesDto empCompliances) throws ParseException, URISyntaxException, NoSuchAlgorithmException, KeyStoreException, IOException, KeyManagementException {
         EmpCompliancesDto empCompliancesIp = empCompliances;
         empCompliancesIp.setEmpCompliancesIp(this.clientInfoConfig.getClientIp());
         empCompliancesIp.setEmpCompliancesHost(clientInfoConfig.getClientHostName());

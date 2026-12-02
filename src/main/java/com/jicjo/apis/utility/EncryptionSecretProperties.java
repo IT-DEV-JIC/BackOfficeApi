@@ -23,4 +23,9 @@ public class EncryptionSecretProperties {
     private String credentialspassword;
     private String mailerusername;
     private String mailerpassword;
+    private String mailerhost;
+    private String mailerport;
+    private String attachmentsdirectory;
+    private String trustStorePath;
+    private String trustStorePassword;
 }

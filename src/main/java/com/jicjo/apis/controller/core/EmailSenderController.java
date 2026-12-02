@@ -14,9 +14,13 @@ import org.springframework.stereotype.Component;
 import org.springframework.stereotype.Repository;
 import org.springframework.web.bind.annotation.*;
 
+import java.io.IOException;
 import java.io.Serial;
 import java.io.Serializable;
 import java.net.URISyntaxException;
+import java.security.KeyManagementException;
+import java.security.KeyStoreException;
+import java.security.NoSuchAlgorithmException;
 import java.text.ParseException;
 
 @AllArgsConstructor
@@ -35,13 +39,13 @@ public class EmailSenderController implements Serializable {
     private EmailSenderService emailSenderService;
 
     @PostMapping("/SendEmail")
-    public ResponseEntity<ResponseDto> sendEmail(@RequestBody EmailLogDto emailLogDto) throws ParseException, URISyntaxException {
+    public ResponseEntity<ResponseDto> sendEmail(@RequestBody EmailLogDto emailLogDto) throws ParseException, URISyntaxException, NoSuchAlgorithmException, KeyStoreException, IOException, KeyManagementException {
         EmailLogDto savedEmailLog = emailSenderService.sendEmail(emailLogDto);
         return ResponseEntity.ok(ResponseMapper.toResponseDto(savedEmailLog));
     }
 
     @PostMapping("/sendEmailWithAttachment")
-    public ResponseEntity<ResponseDto> sendEmailWithAttachment(@RequestBody EmailLogDto emailLogDto) throws ParseException, URISyntaxException {
+    public ResponseEntity<ResponseDto> sendEmailWithAttachment(@RequestBody EmailLogDto emailLogDto) throws ParseException, URISyntaxException, NoSuchAlgorithmException, KeyStoreException, IOException, KeyManagementException {
         EmailLogDto savedEmailLog  = emailSenderService.sendEmailAttachment(emailLogDto);
         return ResponseEntity.ok(ResponseMapper.toResponseDto(savedEmailLog));
     }
